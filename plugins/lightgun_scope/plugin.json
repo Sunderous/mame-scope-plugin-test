@@ -1,0 +1,10 @@
+{
+  "plugin": {
+    "name": "lightgun_scope",
+    "description": "Streams a 240x240 RGB565 crop centered on the P1 lightgun/mouse/trackball crosshair to an external display over TCP (unity_bridge-compatible sender)",
+    "version": "0.1.0",
+    "author": "tom-scope-test",
+    "type": "plugin",
+    "start": "false"
+  }
+}
